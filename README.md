@@ -2,6 +2,8 @@
 
 A lightweight Go library for parsing container resource usage statistics from cgroups. It automatically detects and supports both cgroup v1 and cgroup v2.
 
+[Reqfleet](https://reqfleet.com) currently uses containerstats in production.
+
 ## Features
 
 - **Automatic Version Detection:** Seamlessly switches between cgroup v1 and v2 based on the host environment.
