@@ -1,5 +1,8 @@
 # containerstats
 
+> [!WARNING]
+> **This repository is archived.** The latest code can be found at [`engine-sdk/containerstats`](https://github.com/reqfleet/engine-sdk/tree/main/containerstats).
+
 A lightweight Go library for parsing container resource usage statistics from cgroups. It automatically detects and supports both cgroup v1 and cgroup v2.
 
 [Reqfleet](https://reqfleet.com) currently uses containerstats in production.
